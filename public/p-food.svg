@@ -1,0 +1,57 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="15" flood-opacity="0.2"/>
+    </filter>
+    <linearGradient id="foodBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="100%" stop-color="#ffe4e6"/>
+    </linearGradient>
+    <clipPath id="screenClip">
+      <rect width="280" height="560" rx="30" />
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="#1e1e2e"/>
+  
+  <!-- Phone Mockup -->
+  <g transform="translate(260, 20)">
+    <!-- Body -->
+    <rect x="-10" y="-10" width="300" height="580" rx="40" fill="#333" filter="url(#shadow)"/>
+    <rect width="280" height="560" rx="30" fill="url(#foodBg)"/>
+    
+    <!-- Screen Content -->
+    <g clip-path="url(#screenClip)">
+      <!-- Header Image -->
+      <rect width="280" height="250" fill="#fb7185"/>
+      <circle cx="140" cy="150" r="80" fill="#f43f5e" opacity="0.5"/>
+      <path d="M-20 220 Q140 280 300 220" stroke="white" stroke-width="4" fill="white"/>
+      <rect y="220" width="280" height="340" fill="white"/>
+      
+      <!-- Food Image Placeholder -->
+      <circle cx="140" cy="160" r="60" fill="white"/>
+      <text x="140" y="170" font-family="Arial" font-size="40" text-anchor="middle">🍔</text>
+
+      <!-- Content -->
+      <g transform="translate(20, 260)">
+        <text x="0" y="0" font-family="Arial" font-weight="bold" font-size="24" fill="#1f2937">Classic Burger</text>
+        <rect x="0" y="20" width="80" height="20" rx="10" fill="#fecdd3"/>
+        <text x="40" y="34" font-family="Arial" font-size="12" fill="#881337" text-anchor="middle">Popular</text>
+        
+        <text x="0" y="70" font-family="Arial" font-size="14" fill="#6b7280">
+          Juicy beef patty with fresh lettuce,
+          <tspan x="0" dy="20">tomato, and our secret sauce.</tspan>
+        </text>
+      </g>
+      
+      <!-- Bottom Bar -->
+      <g transform="translate(20, 480)">
+         <rect width="240" height="60" rx="16" fill="#1f2937"/>
+         <text x="30" y="38" font-family="Arial" font-weight="bold" font-size="16" fill="white">$12.99</text>
+         <rect x="130" y="10" width="100" height="40" rx="12" fill="#f43f5e"/>
+         <text x="180" y="36" font-family="Arial" font-weight="bold" font-size="14" fill="white" text-anchor="middle">Add to Cart</text>
+      </g>
+    </g>
+  </g>
+</svg>

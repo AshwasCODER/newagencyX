@@ -1,0 +1,60 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-opacity="0.3"/>
+    </filter>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <clipPath id="screenClip">
+      <rect width="280" height="560" rx="30" />
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="600" fill="#1e1e2e"/>
+  
+  <!-- Phone Mockup -->
+  <g transform="translate(260, 20)">
+    <!-- Body -->
+    <rect x="-10" y="-10" width="300" height="580" rx="40" fill="#333" filter="url(#shadow)"/>
+    <rect width="280" height="560" rx="30" fill="url(#bg)"/>
+    
+    <!-- Screen Content -->
+    <g clip-path="url(#screenClip)">
+      <!-- Map Background -->
+      <path d="M0 0h280v560H0z" fill="#a5f3fc"/>
+      <path d="M0 100 Q140 150 280 100 T560 100" stroke="white" stroke-width="40" fill="none" opacity="0.5"/>
+      <path d="M-50 250 Q100 350 280 200" stroke="white" stroke-width="30" fill="none" opacity="0.5"/>
+      <path d="M100 560 V300" stroke="white" stroke-width="15" fill="none" opacity="0.6"/>
+      
+      <!-- UI Elements -->
+      <!-- Header -->
+      <rect width="280" height="80" fill="rgba(255,255,255,0.9)"/>
+      <circle cx="40" cy="40" r="20" fill="#e5e7eb"/>
+      <rect x="80" y="30" width="120" height="20" rx="4" fill="#1f2937"/>
+      
+      <!-- Location Pins -->
+      <g transform="translate(140, 250)">
+        <circle r="12" fill="#ef4444"/>
+        <path d="M0 0 L0 25" stroke="#ef4444" stroke-width="2"/>
+        <circle r="4" fill="white"/>
+      </g>
+      <g transform="translate(200, 150)">
+        <circle r="12" fill="#3b82f6"/>
+        <path d="M0 0 L0 25" stroke="#3b82f6" stroke-width="2"/>
+        <circle r="4" fill="white"/>
+      </g>
+
+      <!-- Bottom Card -->
+      <g transform="translate(20, 420)">
+        <rect width="240" height="120" rx="16" fill="white" filter="url(#shadow)"/>
+        <rect x="20" y="20" width="60" height="60" rx="8" fill="#e5e7eb"/>
+        <rect x="90" y="30" width="100" height="15" rx="4" fill="#1f2937"/>
+        <rect x="90" y="55" width="80" height="10" rx="4" fill="#9ca3af"/>
+        <rect x="20" y="90" width="200" height="10" rx="4" fill="#3b82f6"/>
+      </g>
+    </g>
+  </g>
+</svg>
