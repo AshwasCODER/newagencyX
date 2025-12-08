@@ -17,10 +17,10 @@ const Advantages = () => {
             <div className="container">
                 <div className="advantages-content">
                     <div className="adv-text">
-                        <h2 className="section-title" style={{ textAlign: 'left', marginBottom: '20px' }}>
+                        <h2 className="section-title">
                             Why Choose <span className="gradient-text">AgencyX?</span>
                         </h2>
-                        <p className="section-subtitle" style={{ textAlign: 'left', margin: '0' }}>
+                        <p className="section-subtitle">
                             We combine creativity with technical expertise to deliver results that matter.
                         </p>
                         <div className="adv-highlight">
